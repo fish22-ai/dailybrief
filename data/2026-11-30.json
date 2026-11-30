@@ -1,0 +1,161 @@
+{
+  "date": "2026-11-30",
+  "mode": "rules",
+  "markets": [
+    {
+      "title": "UK housebuilders embark on share buyback spree",
+      "source": "FT Markets",
+      "url": "https://www.ft.com/content/029a0a0c-0e96-41cc-b751-f40c74426203?syn-25a6b1a6=1",
+      "published": "2026-11-29 13:00",
+      "raw_summary": "Sector hit hard by economic uncertainty, higher interest rates and lower consumer confidence",
+      "insight": {}
+    },
+    {
+      "title": "Even the price of toys is on the rise. How Americans are scaling back holiday plans",
+      "source": "CNBC Economy",
+      "url": "https://www.cnbc.com/2026/11/25/holiday-inflation-thanksgiving-travel-food-gifts.html",
+      "published": "2026-11-28 05:45",
+      "raw_summary": "U.S. consumers face higher food, travel and gift costs in 2026 as inflation and Iran-war energy shocks pressure holiday budgets.",
+      "insight": {}
+    }
+  ],
+  "policy": [
+    {
+      "title": "Spain's conservative party wins, but will need far-right to govern",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives",
+      "published": "2026-11-30 06:23",
+      "raw_summary": "A far-right party is poised to play a key role in deciding who controls Spain's government following what many see as the most contentious election in recent memory.",
+      "insight": {}
+    },
+    {
+      "title": "Will China lose a key European backer as Spain swings to the right?",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3376216/will-china-lose-key-european-backer-spain-swings-right",
+      "published": "2026-11-30 08:07",
+      "raw_summary": "Spanish Prime Minister Pedro Sanchez will not lead a fourth government after right-wing parties won enough seats in Sunday’s national election to form a coalition. It marks the end of a more than eigh",
+      "insight": {}
+    }
+  ],
+  "tech": [
+    {
+      "title": "Amazon’s AI Chip Ambitions Set It on a Course to Compete With Nvidia",
+      "source": "Bloomberg Technology",
+      "url": "https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia",
+      "published": "2026-11-30 06:00",
+      "raw_summary": "The cloud-computing giant is gearing up&nbsp;to sell chips to other companies but must persuade them its silicon is good enough.",
+      "insight": {}
+    },
+    {
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "published": "2026-11-30 05:43",
+      "raw_summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees i",
+      "insight": {}
+    }
+  ],
+  "fallback_reason": "InternalServerError: Error code: 503 - {'error': {'message': '当前分组 default 下对于模型 gpt-6.1sol 无可用渠道 (request id: 20261130122644693976492smc5fwipsrdwz)', 'type': 'new_api_error'}}",
+  "source_stats": {
+    "fed": {
+      "count": 7,
+      "tier": "stable"
+    },
+    "ecb": {
+      "count": 15,
+      "tier": "stable"
+    },
+    "treasury_fr": {
+      "count": 3,
+      "tier": "optional"
+    },
+    "wsj_markets": {
+      "count": 0,
+      "tier": "optional"
+    },
+    "cnbc_econ": {
+      "count": 11,
+      "tier": "stable"
+    },
+    "cnbc_fin": {
+      "count": 20,
+      "tier": "stable"
+    },
+    "economist_fin": {
+      "count": 15,
+      "tier": "stable"
+    },
+    "wallstreetcn": {
+      "count": 0,
+      "tier": "stable"
+    },
+    "eastmoney": {
+      "count": 15,
+      "tier": "optional"
+    },
+    "ft_markets": {
+      "count": 20,
+      "tier": "optional"
+    },
+    "csrc_news": {
+      "count": 0,
+      "tier": "optional"
+    },
+    "safe": {
+      "count": 0,
+      "tier": "optional"
+    },
+    "federal_register": {
+      "count": 3,
+      "tier": "stable"
+    },
+    "whitehouse": {
+      "count": 5,
+      "tier": "stable"
+    },
+    "ustr": {
+      "count": 6,
+      "tier": "stable"
+    },
+    "bbc_world": {
+      "count": 20,
+      "tier": "stable"
+    },
+    "dw_world": {
+      "count": 12,
+      "tier": "stable"
+    },
+    "defensenews": {
+      "count": 10,
+      "tier": "stable"
+    },
+    "un_news": {
+      "count": 20,
+      "tier": "optional"
+    },
+    "npr_world": {
+      "count": 10,
+      "tier": "optional"
+    },
+    "scmp_china": {
+      "count": 20,
+      "tier": "optional"
+    },
+    "ars_technica": {
+      "count": 20,
+      "tier": "stable"
+    },
+    "the_verge": {
+      "count": 10,
+      "tier": "stable"
+    },
+    "bloomberg_tech": {
+      "count": 9,
+      "tier": "stable"
+    },
+    "qbitai": {
+      "count": 10,
+      "tier": "optional"
+    }
+  }
+}
