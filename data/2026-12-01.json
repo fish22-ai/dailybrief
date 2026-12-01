@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-01",
+  "mode": "llm",
+  "markets": [
+    {
+      "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+      "source": "CNBC Economy",
+      "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+      "published": "2026-11-30 14:43",
+      "raw_summary": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation.",
+      "insight": {
+        "what": "日本央行行长植田表示，2027 年核心通胀可能超过 3%，并指出生产者价格维持在约 7% 的高位。",
+        "why": "市场此前把日本央行当成最鸽的主要央行，这番话把再度加息的预期拉了回来，日元汇率和日本国债都要重新定价。",
+        "chain": "日元持续贬值 → 进口能源与原料变贵 → 企业成本推高物价 → 央行担心通胀固化 → 加息预期升温 → 日元套息交易收缩 → 资金回流买入日元 → 日本国债收益率上行",
+        "notes": [
+          "日元贬值为什么推高通胀：日本的能源和很多原料靠进口，日元一贬值，同样一船石油要花更多日元，成本最终转进物价里。",
+          "核心通胀与生产者价格：核心通胀是剔除生鲜食品后消费者面对的物价涨幅；生产者价格是企业进货时的批发价，它先涨，早晚传到货架价格上。",
+          "套息交易 carry trade：借利率很低的日元，换成利息更高的别国资产赚差价。日本一加息，这笔便宜资金的成本上升，大笔仓位要买回日元平仓。",
+          "加息与国债收益率：央行加息抬高整个利率体系的锚，存量国债的固定票息变得不划算，价格下跌、收益率上升，两者反向变动。",
+          "为什么全球市场也在意：日元是全球最常用的低成本融资货币，套息交易一旦集中平仓，资金会从美股等风险资产撤出，波动会外溢到全球。"
+        ]
+      }
+    },
+    {
+      "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
+      "source": "CNBC Economy",
+      "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
+      "published": "2026-11-30 19:06",
+      "raw_summary": "A strong economic growth print would give India's central bank more room to tighten the monetary policy to curb rising inflation.",
+      "insight": {
+        "what": "印度公布季度经济增速达 7.9%，明显高出预期，为央行进一步收紧货币政策对抗通胀留出空间。",
+        "why": "市场原本担心经济放缓、央行不敢动利率，这份数据显示增长扛得住加息，印度国债收益率和卢比汇率都要重新定价。",
+        "chain": "经济增长强劲 → 央行敢于收紧货币 → 加息预期升温 → 印度国债收益率上行 → 外资被更高利息吸引流入 → 卢比汇率获得支撑 → 本地企业融资成本上升",
+        "notes": [
+          "为什么增长强反而可能加息：加息会压低消费和投资，经济弱时央行不敢用；增长 7.9% 说明有余力，宁可先下手压住通胀。",
+          "国债收益率：买国债锁定的年化回报。新发的债给的利息更高，旧债券相比之下不划算就会跌价，收益率和债券价格反向变动。",
+          "利差与资本流动：印度利率比美元利率高出越多，把钱搬去印度买债券越划算，流入的外资就越多。",
+          "汇率与利率的关系：外资买印度资产要先换成卢比，流入越多卢比需求越大，币值就获得支撑。",
+          "对股市的含义：利率上升抬高折现率，未来的利润折算成现在的价值变小，估值偏贵的股票压力更大。"
+        ]
+      }
+    }
+  ],
+  "policy": [
+    {
+      "title": "Australia’s years-long housing boom is coming to an abrupt halt",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/asia/australasia/article/3376369/australias-years-long-housing-boom-coming-abrupt-halt",
+      "published": "2026-12-01 11:19",
+      "raw_summary": "Australia’s slump in home prices deepened in November after interest rate rises and tax changes condemned the market to its worst downturn in 40 years, with few signs the eight-month-long slide is nea",
+      "insight": {
+        "what": "数据显示澳大利亚全国房价 11 月继续下跌，加息与税制变化叠加，楼市跌入四十年来最深的下行。",
+        "why": "市场原本默认澳洲房价只涨不跌，八个月的持续下跌打破了这个信念，银行资产质量、澳元汇率和消费类资产都要重估。",
+        "chain": "央行持续加息 → 房贷月供大幅上升 → 买房需求萎缩 → 房价连续八个月下跌 → 家庭财富缩水削减消费 → 银行坏账风险上升 → 银行股与澳元承压",
+        "notes": [
+          "加息为什么打房价：澳洲房贷多为浮动利率，央行一加息，月供几乎立刻变多，能负担的贷款总额变小，全社会的出价能力一起下降。",
+          "财富效应：房子是澳洲家庭最大的资产，房价下跌让人感觉自己变穷了，就会少买东西，消费降温反过来拖累整体经济。",
+          "银行的风险点：房价大跌时抵押品跟着缩水，一旦借款人还不上钱，银行卖房也收不回贷款，坏账准备上升直接侵蚀利润。",
+          "税制变化的作用：这次下跌不只是加息，税改同时削掉了投资买房的税收优惠，自住和投资两类买家一起退场，跌幅比单纯加息更深。"
+        ]
+      }
+    }
+  ],
+  "tech": [
+    {
+      "title": "Moody’s Sees $1 Trillion AI Spending Boom Raising Lender Risks",
+      "source": "Bloomberg Technology",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/moody-s-sees-1-trillion-ai-spending-boom-raising-lender-risks",
+      "published": "2026-12-01 07:52",
+      "raw_summary": "The five biggest US hyperscalers and CoreWeave Inc. are expected to spend more than $1 trillion in 2027, increasing their reliance on debt and raising risks for lenders financing the artificial intell",
+      "insight": {
+        "what": "穆迪评级预计，美国五大云计算巨头与 CoreWeave 在 2027 年的 AI 支出将超过一万亿美元，债务依赖加深。",
+        "why": "市场一直按现金流稳健给巨头定价，借钱烧算力改变这个假设，发债的信用利差和放贷银行的资产质量都要重新评估。",
+        "chain": "AI 竞赛白热化 → 巨头资本开支膨胀 → 现金流不够用转向发债 → 融资成本随利率上升 → 信用利差走阔 → 银行贷款敞口集中 → AI 收入放缓触发偿债压力 → 信用风险传导至债市",
+        "notes": [
+          "资本开支 capex：公司为建数据中心、买芯片花的大钱。这类钱先花出去、收入在后头，花得越猛，短期现金流越紧。",
+          "信用利差 credit spread：公司债利息比国债高出的那部分，是市场收的风险补偿。借款人风险越大，这个差额就越宽。",
+          "为什么银行紧张：几千亿规模的贷款集中在少数几家借款人身上，一旦其中一家出问题，损失不是分散的而是扎堆出现的。",
+          "敞口 exposure：银行行话，指一家机构对某个风险的涉足金额。敞口越大，同一件坏事发生时亏得越多。",
+          "与利率的联系：借钱越多、利率越高，利息负担越重，所以央行的政策动向会直接放大这个信用风险。"
+        ]
+      }
+    },
+    {
+      "title": "With Trainium4 Chips, Amazon Hopes to Compete With Nvidia",
+      "source": "Bloomberg Technology",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/with-trainium4-chips-amazon-hopes-to-compete-with-nvidia",
+      "published": "2026-12-01 08:33",
+      "raw_summary": "Amazon joins AMD, Microsoft and the other companies hoping to dethrone Nvidia or, at least, put a dent in its dominance. Can they make a chip good enough?&nbsp;",
+      "insight": {
+        "what": "亚马逊推出自研 AI 芯片 Trainium4，目标是挑战英伟达在数据中心训练芯片上的主导地位。",
+        "why": "市场默认 AI 算力只能向英伟达买单，自研芯片若真能用，巨头采购结构改变，英伟达的定价权与毛利率随之承压。",
+        "chain": "云巨头自研芯片 → 采购从英伟达分流 → 英伟达议价能力减弱 → 芯片定价与毛利率承压 → 云厂商算力成本下降 → AI 服务价格有下调空间 → 算力供给瓶颈缓解",
+        "notes": [
+          "为什么巨头要自研：买英伟达的芯片又贵又要排队，自己设计前期投入大，但规模上去后单颗成本更低，还能按自家业务定制。",
+          "毛利率 gross margin：每块收入扣除直接成本后剩下的比例。英伟达芯片卖得贵才撑起高毛利率，竞争一多这个空间就被压缩。",
+          "自研的真正门槛：设计芯片难，配套软件更难。英伟达的护城河是整套编程生态，自研芯片必须让开发者愿意迁移过来才算成功。",
+          "对云价格的影响：算力是云厂商最大的成本项之一，成本降下来，才有空间在 AI 服务上打价格战抢客户。",
+          "资本开支的另一面：自研意味着把钱从买芯片转向建产线和研发，对整个芯片供应链的订单流向是结构性改变。"
+        ]
+      }
+    }
+  ],
+  "source_stats": {
+    "fed": {
+      "count": 7,
+      "tier": "stable"
+    },
+    "ecb": {
+      "count": 15,
+      "tier": "stable"
+    },
+    "treasury_fr": {
+      "count": 3,
+      "tier": "optional"
+    },
+    "wsj_markets": {
+      "count": 0,
+      "tier": "optional"
+    },
+    "cnbc_econ": {
+      "count": 12,
+      "tier": "stable"
+    },
+    "cnbc_fin": {
+      "count": 20,
+      "tier": "stable"
+    },
+    "economist_fin": {
+      "count": 15,
+      "tier": "stable"
+    },
+    "wallstreetcn": {
+      "count": 0,
+      "tier": "stable"
+    },
+    "eastmoney": {
+      "count": 20,
+      "tier": "optional"
+    },
+    "ft_markets": {
+      "count": 20,
+      "tier": "optional"
+    },
+    "csrc_news": {
+      "count": 6,
+      "tier": "optional"
+    },
+    "safe": {
+      "count": 0,
+      "tier": "optional"
+    },
+    "federal_register": {
+      "count": 3,
+      "tier": "stable"
+    },
+    "whitehouse": {
+      "count": 6,
+      "tier": "stable"
+    },
+    "ustr": {
+      "count": 5,
+      "tier": "stable"
+    },
+    "bbc_world": {
+      "count": 20,
+      "tier": "stable"
+    },
+    "dw_world": {
+      "count": 12,
+      "tier": "stable"
+    },
+    "defensenews": {
+      "count": 10,
+      "tier": "stable"
+    },
+    "un_news": {
+      "count": 20,
+      "tier": "optional"
+    },
+    "npr_world": {
+      "count": 10,
+      "tier": "optional"
+    },
+    "scmp_china": {
+      "count": 20,
+      "tier": "optional"
+    },
+    "ars_technica": {
+      "count": 20,
+      "tier": "stable"
+    },
+    "the_verge": {
+      "count": 10,
+      "tier": "stable"
+    },
+    "bloomberg_tech": {
+      "count": 20,
+      "tier": "stable"
+    },
+    "qbitai": {
+      "count": 10,
+      "tier": "optional"
+    }
+  }
+}
