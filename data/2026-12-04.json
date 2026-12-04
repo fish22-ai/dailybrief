@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-04",
+  "mode": "llm",
+  "markets": [
+    {
+      "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+      "source": "CNBC Economy",
+      "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+      "published": "2026-12-04 14:03",
+      "raw_summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
+      "insight": {
+        "what": "印度央行超预期加息50个基点，10月零售通胀达6.09%，预计高位持续到2027年中。",
+        "why": "市场原本以为新兴市场加息周期已接近尾声，这次超预期加息和通胀长期化预期抬高印度资产的风险溢价，卢比和印度债券都要重估。",
+        "chain": "零售通胀升至6.09% → 印度央行超预期加息 → 印度债券收益率上升 → 卢比资产回报变高 → 外资换入卢比买债 → 卢比汇率走强 → 高估值股票承压",
+        "notes": [
+          "加息50个基点就是央行把政策利率一次性提高0.5个百分点，幅度比常见的0.25个百分点更大，说明央行认为通胀压力很急。",
+          "零售通胀衡量普通家庭买一篮子日常商品和服务的价格涨幅，6.09%意味着同样的东西一年贵了约6%，已越过印度央行4%的目标。",
+          "债券价格和收益率反向变动：新债利息更高时，旧债必须降价才有人买，所以加息落地后，手里持有的旧债券会贬值。",
+          "利差就是两国利率的差距，印度利率比美国高，国际资金换成卢比去买印度债券更划算，卢比需求增加，汇率就走强。",
+          "新兴市场加息通常会拦住一部分资金外流，但也抬高企业借钱成本，增长可能放缓，所以股市往往先跌，汇率反而先稳住。",
+          "为什么加息压股价？加息抬高无风险利率 Rf，也就是把未来收益折算成今天价值时用的折现率，未来盈利越远的公司，现值缩水越明显。"
+        ]
+      }
+    },
+    {
+      "title": "French government bonds rally on Lisnard polling surge",
+      "source": "FT Markets",
+      "url": "https://www.ft.com/content/049e215d-8e78-48dd-80e4-b99c46525a50?syn-25a6b1a6=1",
+      "published": "2026-12-04 01:48",
+      "raw_summary": "Emergence of rightwing presidential hopeful sparks investor hopes of avoiding Le Pen-Mélenchon run-off",
+      "insight": {
+        "what": "法国右翼总统候选人利斯纳民调冲高，法国国债上涨，市场押注极右与极左决选风险下降。",
+        "why": "市场原本担心极右与极左进入决选冲击法国财政和欧盟稳定，民调变化降低了这个尾部风险，法国国债与欧元资产因此重新定价。",
+        "chain": "利斯纳民调冲高 → 极右极左决选概率下降 → 法国政治不确定性降低 → 投资者要求的风险溢价下降 → 法国国债被买入 → 国债收益率回落 → 法德国债利差收窄",
+        "notes": [
+          "法国国债是法国政府借钱发的债券，收益率是投资者持有到期的年化回报，也是市场给法国政府信用定价的直接指标。",
+          "风险溢价是投资者为承担不确定性而额外要求的回报，政治风险越高，要求的补偿越多，债券收益率就越高。",
+          "利差是两种债券收益率的差，法德国债利差就是法国比德国多付多少利息，市场紧张时利差走阔，缓和时就会收窄。",
+          "法国总统选举要两轮投票，如果极右和极左进入决选，市场会担心财政大幅扩张和欧盟关系生变，这就是原本定价的风险。",
+          "为什么国债上涨等于收益率下降？债券价格和收益率反向变动，买的人多了价格被推高，折算出来的收益率就下来了。",
+          "法国国债收益率回落，法国银行的融资成本跟着下降，欧元区整体风险偏好回升，欧元和欧洲股市也会跟着受益。"
+        ]
+      }
+    }
+  ],
+  "policy": [],
+  "tech": [
+    {
+      "title": "OpenAI Revenue Slowdown Report Fuels Global AI Selloff",
+      "source": "Bloomberg Technology",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says",
+      "published": "2026-12-04 12:12",
+      "raw_summary": "OpenAI is trailing an internal goal set for the final quarter, the Wall Street Journal reported, sparking a global slump in artificial intelligence stocks on concern the technology’s payoff may prove ",
+      "insight": {
+        "what": "华尔街日报报道OpenAI四季度营收落后内部目标，引发全球人工智能股票抛售。",
+        "why": "市场原本把人工智能需求当成半导体和数据中心投资持续增长的前提，营收不及预期动摇了这个假设，芯片与算力链估值都要重估。",
+        "chain": "OpenAI营收落后目标 → 人工智能变现前景被质疑 → 市场下调算力需求预期 → 芯片和数据中心订单放缓 → 半导体公司收入预期下调 → 高估值科技股承压 → 人工智能产业链融资降温",
+        "notes": [
+          "营收是企业卖产品收到的总钱数，还没扣成本，内部目标是公司自己定的计划值，落后目标说明增长节奏可能没原先想的快。",
+          "OpenAI是人工智能应用的大买家，它花钱买芯片、租算力、建数据中心，这些开支就是上游公司的收入，所以它的收入预期会传到整条产业链。",
+          "股票价格很大程度反映市场对未来盈利的预期，预期从高增长下调，即使公司眼下还在赚钱，股价也会先跌下来。",
+          "资本开支就是企业花大钱建厂房、买设备，人工智能公司的数据中心投资属于资本开支，一旦预期缩减，芯片和电力设备订单都会受影响。",
+          "为什么高估值股票跌得更狠？股价里包含很多对遥远未来盈利的期待，利率或风险偏好一变，这部分远期价值缩水最明显。",
+          "全球抛售说明投资者把这条消息当成行业信号，而不只是一家公司的业绩问题，情绪扩散会让资金先从高波动的科技股撤出。"
+        ]
+      }
+    },
+    {
+      "title": "AirTrunk Plans About $20 Billion for Japan Data Center Buildout",
+      "source": "Bloomberg Technology",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/airtrunk-plans-about-20-billion-for-japan-data-center-buildout",
+      "published": "2026-12-04 10:18",
+      "raw_summary": "Australia’s AirTrunk plans to invest about ¥3 trillion ($19 billion) in new data centers in Japan, targeting roughly 900 megawatts of additional computational capacity.",
+      "insight": {
+        "what": "澳大利亚数据中心公司AirTrunk计划在日本投资约3万亿日元建数据中心，新增算力约900兆瓦。",
+        "why": "市场原本担心人工智能资本开支降温，这笔近200亿美元的长期投资说明数据中心需求仍在扩张，日本电力与芯片链的预期要重新抬升。",
+        "chain": "3万亿日元建数据中心 → 新增近900兆瓦算力 → 芯片和服务器采购增加 → 日本电力需求上升 → 电网和变电设备投资扩大 → 数据中心不动产信托受关注",
+        "notes": [
+          "兆瓦是发电和用电能力的单位，900兆瓦大约相当于一座大型电站的规模，数据中心耗电巨大，所以算力扩张必然带动电力需求。",
+          "数据中心是存放大量服务器、专门跑人工智能训练和云计算的厂房，它不直接生产商品，但耗电和买芯片的规模非常大。",
+          "近200亿美元的投资会变成芯片、服务器、冷却设备和建筑订单，谁拿到这些订单，谁的远期收入预期就被抬高。",
+          "电力是人工智能扩张的瓶颈，新增算力必须配套电网和变电设施，否则机器买了也开不起来，所以电力设备商跟着受益。",
+          "不动产投资信托基金是让大家合起来持有办公楼、数据中心这类收租资产的工具，租金现金流稳定，利率下行时更受欢迎。",
+          "外资在日本投巨资，需要把美元或澳元换成日元，短期增加日元需求；但建设期结束后利润汇出，又可能反过来压低日元。"
+        ]
+      }
+    }
+  ],
+  "source_stats": {
+    "fed": {
+      "count": 5,
+      "tier": "stable"
+    },
+    "ecb": {
+      "count": 15,
+      "tier": "stable"
+    },
+    "treasury_fr": {
+      "count": 5,
+      "tier": "optional"
+    },
+    "wsj_markets": {
+      "count": 0,
+      "tier": "optional"
+    },
+    "cnbc_econ": {
+      "count": 16,
+      "tier": "stable"
+    },
+    "cnbc_fin": {
+      "count": 20,
+      "tier": "stable"
+    },
+    "economist_fin": {
+      "count": 15,
+      "tier": "stable"
+    },
+    "wallstreetcn": {
+      "count": 0,
+      "tier": "stable"
+    },
+    "eastmoney": {
+      "count": 18,
+      "tier": "optional"
+    },
+    "ft_markets": {
+      "count": 20,
+      "tier": "optional"
+    },
+    "csrc_news": {
+      "count": 4,
+      "tier": "optional"
+    },
+    "safe": {
+      "count": 0,
+      "tier": "optional"
+    },
+    "federal_register": {
+      "count": 5,
+      "tier": "stable"
+    },
+    "whitehouse": {
+      "count": 7,
+      "tier": "stable"
+    },
+    "ustr": {
+      "count": 9,
+      "tier": "stable"
+    },
+    "bbc_world": {
+      "count": 20,
+      "tier": "stable"
+    },
+    "dw_world": {
+      "count": 11,
+      "tier": "stable"
+    },
+    "defensenews": {
+      "count": 10,
+      "tier": "stable"
+    },
+    "un_news": {
+      "count": 20,
+      "tier": "optional"
+    },
+    "npr_world": {
+      "count": 10,
+      "tier": "optional"
+    },
+    "scmp_china": {
+      "count": 20,
+      "tier": "optional"
+    },
+    "ars_technica": {
+      "count": 20,
+      "tier": "stable"
+    },
+    "the_verge": {
+      "count": 10,
+      "tier": "stable"
+    },
+    "bloomberg_tech": {
+      "count": 20,
+      "tier": "stable"
+    },
+    "qbitai": {
+      "count": 10,
+      "tier": "optional"
+    }
+  }
+}
