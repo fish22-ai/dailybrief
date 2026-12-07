@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-07",
+  "mode": "llm",
+  "markets": [
+    {
+      "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+      "source": "CNBC Economy",
+      "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
+      "published": "2026-12-02 16:28",
+      "raw_summary": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
+      "insight": {
+        "what": "澳大利亚第三季度经济增速降至百分之一九，低于预期，为一年多来最弱。",
+        "why": "市场原本预期澳洲经济能支撑央行继续加息抗通胀；增长明显走弱提高了暂停加息甚至转向降息的预期，澳债和澳元需要重新定价。",
+        "chain": "经济增长明显走弱 → 国内需求预期降温 → 通胀回落压力增加 → 央行继续加息理由减弱 → 澳债收益率下行 → 澳元吸引力下降 → 澳元汇率承压",
+        "notes": [
+          "经济增长放缓意味着企业销售和居民收入扩张变慢，国内对商品、服务和进口的需求也会减弱。",
+          "央行加息原本是为了给经济降温、压低通胀，但增长已经很弱时，继续收紧可能让衰退风险更高。",
+          "降息预期会压低澳债收益率，因为市场预计未来央行政策利率更低，新发债券要求的利息随之下降。",
+          "澳元吸引力下降的原因：利率优势收窄后，持有澳元资产相对其他货币的回报降低，资金买入意愿减弱。"
+        ]
+      }
+    }
+  ],
+  "policy": [
+    {
+      "title": "China’s quant funds face tighter scrutiny under new CSRC non-public data rules",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/business/markets/article/3377089/chinas-quant-funds-face-tighter-scrutiny-under-new-csrc-non-public-data-rules",
+      "published": "2026-12-07 15:00",
+      "raw_summary": "China’s fast-growing quant funds appear to have landed in regulators’ crosshairs as Beijing widens its crackdown against trading on confidential data amid market volatility and weak investor sentiment",
+      "insight": {
+        "what": "中国证监会在草案中收紧非公开数据规则，量化基金使用保密数据进行交易将面临更严审查。",
+        "why": "市场原本担心量化交易放大波动，却低估了数据使用限制对策略成本和容量的影响；新规可能压低量化资金交易活跃度，并抬高相关公司合规成本。",
+        "chain": "非公开数据使用受限 → 部分量化策略难以执行 → 可管理资金规模缩小 → 交易与数据投入受限 → 量化业务收入承压 → 金融信息服务商订单减少 → 相关股票盈利预期下调",
+        "notes": [
+          "量化基金是用数学模型和计算机程序做交易决策的基金，需要大量历史行情、财报和另类数据。",
+          "非公开数据就是没有向所有投资者公开的信息，规则重点防范利用保密信息获取不公平的交易优势。",
+          "策略容量指一套交易方法在不太推高成本、也不削弱收益的情况下，最多能够管理多少资金。",
+          "合规成本上升会挤压利润；若数据采购和交易执行都受限，量化机构的业务扩张就会放慢。"
+        ]
+      }
+    },
+    {
+      "title": "Hong Kong on track for surplus despite capital-account deficit, Paul Chan says",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377080/hong-kong-track-surplus-despite-capital-account-deficit-paul-chan-says",
+      "published": "2026-12-07 12:32",
+      "raw_summary": "Hong Kong is expected to record an overall fiscal surplus this financial year, despite a continued deficit in its capital account, the finance chief has said, pledging to strictly control government s",
+      "insight": {
+        "what": "香港财政司司长陈茂波预计本财年整体有财政盈余，并承诺严格控支、制定最后一份预算案。",
+        "why": "市场原本担心资本账赤字和外部波动会扩大香港财政压力；整体盈余和控支承诺降低了国债供给与财政风险预期，港债及港元资产估值获得支撑。",
+        "chain": "整体财政盈余确认 → 政府控支承诺增强 → 债券供给压力下降 → 期限溢价回落 → 港债收益率获得支撑 → 港元融资成本趋稳 → 房地产与金融股估值受益",
+        "notes": [
+          "财政盈余是政府一段时间内的收入大于支出，说明不必完全依靠新增借款来弥补资金缺口。",
+          "资本账赤字主要记录投资和金融资产的跨境变化，不能直接等同于政府日常收支出现同等规模亏空。",
+          "期限溢价 term premium 是投资者持有长期债券而非不断买短期债券所要求的额外补偿，财政不确定上升时它会变大。",
+          "港债收益率趋稳有助于压低长期融资成本，但香港利率仍深受美元利率影响，不能只看本地财政。"
+        ]
+      }
+    }
+  ],
+  "tech": [
+    {
+      "title": "Data Center Fears Spur 40% Cut to Neocloud Spending Outlook",
+      "source": "Bloomberg Technology",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/ai-computing-neoclouds-set-to-spend-40-less-on-data-center-woes",
+      "published": "2026-12-07 13:04",
+      "raw_summary": "Neoclouds that supply artificial intelligence computing power to technology giants such as Microsoft Corp., Meta Platforms Inc. and Anthropic PBC are set to spend roughly 40% less than previously fore",
+      "insight": {
+        "what": "受融资、审批和建设困难影响，人工智能新型云厂商到二零三零年的支出预计较原预测削减约四成。",
+        "why": "市场原本按算力需求高速增长推算数据中心投资会持续扩张；支出下修改变了芯片、服务器和电力设备的订单预期，相关供应商增长预期面临下调。",
+        "chain": "数据中心建设受阻 → 新型云厂商扩张放慢 → 算力资本开支下调 → 芯片服务器订单减少 → 上游设备需求降温 → 供应商产能利用率下降 → 算力产业链盈利承压",
+        "notes": [
+          "新型云厂商 neocloud 是专门租人工智能算力给其他公司的服务商，需要先建数据中心再向客户收费。",
+          "资本开支是公司购买芯片、服务器和建设设施的支出，会直接变成上游供应商的订单和收入。",
+          "数据中心从审批、拿地到通电需要较长时间，融资收紧时，尚未完工的项目最容易推迟或缩减。",
+          "支出下修不等于人工智能需求消失，也可能只是建设跟不上；但它会改变未来几年设备交付的节奏。"
+        ]
+      }
+    },
+    {
+      "title": "SoftBank Credit Risk Hits Highest Since 2009 on OpenAI Concerns",
+      "source": "Bloomberg Technology",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/softbank-credit-risk-hits-highest-since-2009-on-openai-woes",
+      "published": "2026-12-07 09:50",
+      "raw_summary": "SoftBank Group Corp.’s credit risk has surged to its highest level since 2009 as slowing revenue growth at OpenAI raises fresh concerns about the Japanese technology investor’s ability to recoup its m",
+      "insight": {
+        "what": "因 OpenAI 收入增长放缓，软银集团信用风险升至二零零九年以来最高，市场担忧其投资难回收。",
+        "why": "市场原本把软银视为人工智能浪潮的主要受益者；若核心被投企业增长放慢，其巨额投资回收难度上升，软银融资成本和股东回报预期都会恶化。",
+        "chain": "OpenAI 增长放缓 → 投资回收预期推迟 → 软银资产价值承压 → 债权人要求的风险补偿上升 → 软银融资成本提高 → 股东可分配回报减少 → 软银股票与债券价格承压",
+        "notes": [
+          "信用风险是借款人不能按时付息或还本的风险，市场通常用债券价格或信用违约掉期来衡量。",
+          "软银对人工智能企业投入很大，但这些企业尚未提供足够利润时，投资回报主要依赖未来增长和后续融资。",
+          "债权人要求的风险补偿上升，会推高新借款利息，也会让尚未到期的旧债券在市场上降价。",
+          "股东回报排在债权人之后，融资成本提高后，企业利润中留给股东的那一部分通常会更少。"
+        ]
+      }
+    }
+  ],
+  "source_stats": {
+    "fed": {
+      "count": 5,
+      "tier": "stable"
+    },
+    "ecb": {
+      "count": 15,
+      "tier": "stable"
+    },
+    "treasury_fr": {
+      "count": 5,
+      "tier": "optional"
+    },
+    "wsj_markets": {
+      "count": 0,
+      "tier": "optional"
+    },
+    "cnbc_econ": {
+      "count": 16,
+      "tier": "stable"
+    },
+    "cnbc_fin": {
+      "count": 20,
+      "tier": "stable"
+    },
+    "economist_fin": {
+      "count": 14,
+      "tier": "stable"
+    },
+    "wallstreetcn": {
+      "count": 0,
+      "tier": "stable"
+    },
+    "eastmoney": {
+      "count": 19,
+      "tier": "optional"
+    },
+    "ft_markets": {
+      "count": 20,
+      "tier": "optional"
+    },
+    "csrc_news": {
+      "count": 7,
+      "tier": "optional"
+    },
+    "safe": {
+      "count": 0,
+      "tier": "optional"
+    },
+    "federal_register": {
+      "count": 5,
+      "tier": "stable"
+    },
+    "whitehouse": {
+      "count": 7,
+      "tier": "stable"
+    },
+    "ustr": {
+      "count": 9,
+      "tier": "stable"
+    },
+    "bbc_world": {
+      "count": 20,
+      "tier": "stable"
+    },
+    "dw_world": {
+      "count": 13,
+      "tier": "stable"
+    },
+    "defensenews": {
+      "count": 10,
+      "tier": "stable"
+    },
+    "un_news": {
+      "count": 20,
+      "tier": "optional"
+    },
+    "npr_world": {
+      "count": 10,
+      "tier": "optional"
+    },
+    "scmp_china": {
+      "count": 20,
+      "tier": "optional"
+    },
+    "ars_technica": {
+      "count": 20,
+      "tier": "stable"
+    },
+    "the_verge": {
+      "count": 10,
+      "tier": "stable"
+    },
+    "bloomberg_tech": {
+      "count": 20,
+      "tier": "stable"
+    },
+    "qbitai": {
+      "count": 10,
+      "tier": "optional"
+    }
+  }
+}
