@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-08",
+  "mode": "llm",
+  "markets": [
+    {
+      "title": "Next ECB president vows to ‘act decisively’ in event of bond market turmoil",
+      "source": "FT Markets",
+      "url": "https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461?syn-25a6b1a6=1",
+      "published": "2026-12-08 00:20",
+      "raw_summary": "Pablo Hernández de Cos stresses that the central bank’s fight against inflation must not be compromised by the financing needs of heavily indebted governments.",
+      "insight": {
+        "what": "下任欧洲央行行长德科斯表示，若债市动荡将果断出手，但抗通胀不能为高负债政府的融资需求让步。",
+        "why": "市场担心高负债国融资压力迫使央行容忍通胀，这番表态重申央行独立性，为欧元区债券利差和欧元定调。",
+        "chain": "下任行长承诺果断行动 → 债市失序时央行会出手 → 但抗通胀立场不让步 → 不为高负债国压低利率 → 重债国融资成本难降 → 国债利差维持高位 → 高负债国债券价格承压",
+        "notes": [
+          "债市动荡指国债被集中抛售、收益率急升；欧洲央行若入场买入国债，就能压低收益率、稳定债券价格。",
+          "为什么担心为高负债政府融资让步？政府债务越重越希望利率低；若央行为此放水，通胀就会失控，这叫财政主导。",
+          "国债利差是重债国国债收益率与德国国债收益率的差，利差越宽说明市场越担心该国还债能力。",
+          "收益率上升债券价格下跌：债券价格和收益率呈反向变动，新债利息更高时旧债必须降价才有人买。",
+          "欧元区内部利率分化会削弱欧元资产的吸引力，跨境资金配置更谨慎，欧元汇率因此容易承压。",
+          "央行独立性指央行按通胀和就业决策，不受政府借钱需求左右，这是通胀预期不脱锚的基石。"
+        ]
+      }
+    },
+    {
+      "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+      "source": "CNBC Finance",
+      "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+      "published": "2026-12-08 04:42",
+      "raw_summary": "Raising rates might be the easiest decision the Fed will have to make for a while.",
+      "insight": {
+        "what": "CNBC 指出美联储即将加息，但称加息只是最容易的一步，之后的政策路径才真正棘手。",
+        "why": "市场原本以为加息后就看清方向，报道强调后续路径更棘手，意味着利率不确定性上升，美债收益率曲线和美元要重估。",
+        "chain": "Fed加息预期升温 → 短端美债收益率上行 → 后续路径更难预测 → 期限溢价上升 → 长端美债收益率走高 → 美债价格下跌 → 高估值成长股承压",
+        "notes": [
+          "短端美债对政策利率最敏感，两年期收益率直接反映市场对未来两年美联储利率路径的预期。",
+          "期限溢价 term premium 是投资者持有长期国债、而非滚动买短期国债所要求的额外补偿，不确定性越大要求越高。",
+          "为什么加息之后更难？政策利率越高，越要权衡压通胀和保增长，任何一步走错都可能引发市场重新定价。",
+          "收益率上升债券价格下跌：债券价格和收益率呈反向变动，因为新债利息更高时，旧债必须降价才有人买。",
+          "为什么高估值成长股更受伤？它的利润多在未来，利率上升时，远期利润折算成现在的价值缩水更明显。"
+        ]
+      }
+    }
+  ],
+  "policy": [
+    {
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-08 18:21",
+      "raw_summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+      "insight": {
+        "what": "美国两党预算谈判临近12月11日期限，五角大楼准备在政府停摆时撤走驻欧军队并暂停对乌援助。",
+        "why": "市场原本不担心停摆，如今国防和援助可能中断，意味着联邦支出与国债发行节奏生变，避险资产和美国信用定价要重估。",
+        "chain": "预算谈判逼近期限 → 政府停摆风险上升 → 联邦支出与军购延后 → 国防企业盈利预期下调 → 经济增长预期小幅下修 → 市场转向避险 → 美债和黄金价格获支撑",
+        "notes": [
+          "政府停摆指国会没通过预算，联邦机构无钱运转而部分关门，非核心岗位员工停薪，经济数据也常推迟发布。",
+          "为什么停摆会影响国债？联邦政府靠发债支付开支，预算僵局会打乱发债节奏，也影响市场对美国财政纪律的信心。",
+          "国防订单属于财政支出，一旦延后，相关军工企业的营收和利润预期会被下调，股价随之承压。",
+          "避险资产指市场恐慌时资金涌入的资产，如美国国债、黄金和瑞郎，它们的价格往往逆势上涨。",
+          "预算谈判的期限效应：越接近最后期限，双方筹码博弈越激烈，市场对尾部风险的定价也会上升。"
+        ]
+      }
+    }
+  ],
+  "tech": [
+    {
+      "title": "Token Volume Is Problem in AI Trade, BofA's Raedler Says",
+      "source": "Bloomberg Technology",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-08/token-volume-is-problem-in-ai-trade-bofa-s-raedler-says-video",
+      "published": "2026-12-08 17:04",
+      "raw_summary": "Sebastian Raedler, Bank of America's global research European equity strategy head, discusses the current market situation and artificial intelligence trade. \"Effectively, you have a very strong globa",
+      "insight": {
+        "what": "美银策略师拉德勒称全球增长环境很强但根基脆弱，并指出 token 调用量是 AI 交易的关键问题。",
+        "why": "市场原本把 AI 交易当作增长引擎，这番提醒让投资者重新审视 AI 收入与算力投入是否匹配，高估值科技股和芯片股面临重估。",
+        "chain": "AI交易根基受质疑 → 市场重估token变现前景 → 担心调用量增长放缓 → AI企业收入预期下调 → 算力资本开支预期下调 → 芯片需求预期下降 → 高估值科技股承压",
+        "notes": [
+          "token 是大模型处理文字的基本计费单位，可以粗略理解为模型读写的字数；调用量越大，算力和芯片需求越高。",
+          "为什么 AI 交易怕 token 量出问题？市场按 AI 收入随调用量高速增长来给科技股和芯片股估值，量不及预期，收入故事就松动。",
+          "资本开支指企业买芯片、建数据中心的长期投入；AI 收入预期下降时，巨头往往会下调资本开支，上游芯片订单首当其冲。",
+          "估值重估：股价等于未来利润折算成今天的现值，预期利润或折现率变化时，投资者会重新给股票定价。",
+          "为什么高估值股票跌得更多？因为它的利润更多落在遥远未来，预期一变，现值缩水的幅度更大。"
+        ]
+      }
+    },
+    {
+      "title": "Can Crypto Survive the AI and Quantum Computing Threat?",
+      "source": "Bloomberg Technology",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-08/can-crypto-survive-the-ai-and-quantum-computing-threat-video",
+      "published": "2026-12-08 15:18",
+      "raw_summary": "Bitcoin traders remain on edge following a bruising selloff amid concerns over AI and quantum computing threats to encryption. OKX's Gracie Lin remains optimistic about Bitcoin's medium-term outlook, ",
+      "insight": {
+        "what": "比特币在加密安全担忧中大幅下跌，投资者担心 AI 与量子计算可能破解现有加密算法，业界看法分歧。",
+        "why": "市场原本把比特币视为安全资产，加密算法被攻破的担忧动摇了它的底层信任，持有者重新评估风险，比特币与加密资产价格承压。",
+        "chain": "AI与量子计算威胁加密 → 市场担心加密算法被破解 → 比特币底层信任受质疑 → 持币者选择抛售离场 → 比特币价格下跌 → 加密相关股票跟随下跌 → 资金回流国债等传统资产",
+        "notes": [
+          "量子计算可能让现有加密算法变脆弱，业界正在研发抗量子密码，担心的是资金和数据被批量破解。",
+          "比特币的安全依赖私钥和哈希算法，一旦算法被攻破或市场担心被攻破，币的信任基础就会动摇。",
+          "为什么 AI 会加剧威胁？AI 能更快地寻找漏洞、自动化攻击，让破解成本和速度都更有利于攻击者。",
+          "为什么抛售会传导到股票？交易所、挖矿和加密相关公司收入与币价高度绑定，币价下跌会直接压低它们的盈利预期。",
+          "避险资金流向：当风险资产受质疑时，资金往往回流国债、黄金等传统避险资产，推高其价格。"
+        ]
+      }
+    }
+  ],
+  "source_stats": {
+    "fed": {
+      "count": 5,
+      "tier": "stable"
+    },
+    "ecb": {
+      "count": 15,
+      "tier": "stable"
+    },
+    "treasury_fr": {
+      "count": 7,
+      "tier": "optional"
+    },
+    "wsj_markets": {
+      "count": 0,
+      "tier": "optional"
+    },
+    "cnbc_econ": {
+      "count": 14,
+      "tier": "stable"
+    },
+    "cnbc_fin": {
+      "count": 20,
+      "tier": "stable"
+    },
+    "economist_fin": {
+      "count": 15,
+      "tier": "stable"
+    },
+    "wallstreetcn": {
+      "count": 0,
+      "tier": "stable"
+    },
+    "eastmoney": {
+      "count": 20,
+      "tier": "optional"
+    },
+    "ft_markets": {
+      "count": 20,
+      "tier": "optional"
+    },
+    "csrc_news": {
+      "count": 7,
+      "tier": "optional"
+    },
+    "safe": {
+      "count": 0,
+      "tier": "optional"
+    },
+    "federal_register": {
+      "count": 7,
+      "tier": "stable"
+    },
+    "whitehouse": {
+      "count": 6,
+      "tier": "stable"
+    },
+    "ustr": {
+      "count": 9,
+      "tier": "stable"
+    },
+    "bbc_world": {
+      "count": 20,
+      "tier": "stable"
+    },
+    "dw_world": {
+      "count": 12,
+      "tier": "stable"
+    },
+    "defensenews": {
+      "count": 10,
+      "tier": "stable"
+    },
+    "un_news": {
+      "count": 20,
+      "tier": "optional"
+    },
+    "npr_world": {
+      "count": 10,
+      "tier": "optional"
+    },
+    "scmp_china": {
+      "count": 20,
+      "tier": "optional"
+    },
+    "ars_technica": {
+      "count": 20,
+      "tier": "stable"
+    },
+    "the_verge": {
+      "count": 10,
+      "tier": "stable"
+    },
+    "bloomberg_tech": {
+      "count": 20,
+      "tier": "stable"
+    },
+    "qbitai": {
+      "count": 10,
+      "tier": "optional"
+    }
+  }
+}

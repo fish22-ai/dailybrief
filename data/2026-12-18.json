@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-18",
+  "mode": "llm",
+  "markets": [
+    {
+      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+      "source": "CNBC Economy",
+      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+      "published": "2026-12-18 11:58",
+      "raw_summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
+      "insight": {
+        "what": "日本央行将政策利率上调至31年来最高，通胀升至2.5%，核心通胀创一年新高。",
+        "why": "市场此前押注日本继续宽松，这次加息确认政策转向，日元套息交易的利差优势收窄，日元、日本国债和全球资金流向都要重估。",
+        "chain": "日本央行加息 → 日本国债收益率上行 → 日本国债价格下跌 → 日元利差优势收窄 → 套息交易平仓 → 资金买回日元 → 日元汇率升值 → 日本出口股承压",
+        "notes": [
+          "核心通胀指扣除生鲜食品等波动大的项目后的物价涨幅，更能反映基础通胀压力，是日本央行加息的重要依据。",
+          "套息交易 carry trade 是借入低利率货币去买高收益资产，赚取利差；一旦日元加息，借日元的成本上升，交易就不划算。",
+          "为什么加息会让日元升值？日元利率上升，持有日元的回报提高，做空日元的资金要买回日元平仓，需求增加推高汇率。",
+          "收益率上升债券价格下跌：债券价格和收益率呈反向变动，新债利息更高时，旧债必须降价才有人买。",
+          "为什么出口股承压？日元升值让日本出口商品在海外的价格变贵，换回日元后的利润也会缩水。",
+          "31年来最高：日本长期维持超低利率，哪怕小幅加息也会让市场重新评估全球资金的成本，影响面超出日本。"
+        ]
+      }
+    },
+    {
+      "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+      "source": "CNBC Economy",
+      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+      "published": "2026-12-17 23:09",
+      "raw_summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
+      "insight": {
+        "what": "欧洲央行跟随美联储加息，此前英国央行意外维持利率不变；欧央行预计通胀到2029年才回到2%。",
+        "why": "市场原本预期通胀较快回落、加息接近尾声，新的预测把达标时间推到2029年，欧元区利率更高更久的预期被迫重估。",
+        "chain": "欧央行跟随Fed加息 → 通胀预测维持3.1% → 2%目标推迟到2029年 → 降息预期大幅降温 → 欧元区债券收益率上行 → 欧元区债券价格下跌 → 欧元对美元走强",
+        "notes": [
+          "欧洲央行通胀预测：官员预计欧元区通胀在2026和2027年平均3.1%，直到2029年才回到2%目标，远高于目标。",
+          "为什么加息预期落空会让债券下跌？加息预期升温时，新债利率更高，旧债吸引力下降，价格随之下跌。",
+          "收益率上升债券价格下跌：债券价格和收益率呈反向变动，新债利息更高时，旧债必须降价才有人买。",
+          "英国央行意外按兵不动，说明各央行节奏分化，但欧央行通胀预测偏强，市场对欧美利率差和欧元汇率要重新定价。",
+          "为什么更高更久的利率会支撑欧元？欧元资产利息更高，吸引跨境资金买入欧元资产，欧元需求上升。",
+          "利率更高更久 higher for longer：指政策利率在较长时间维持高位，压制通胀，也会让高负债企业和家庭更难受。"
+        ]
+      }
+    }
+  ],
+  "policy": [
+    {
+      "title": "Hong Kong fund assets fall 2.3% despite US$4.7 billion in net inflows",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/business/banking-finance/article/3378590/hong-kong-fund-assets-fall-23-despite-us47-billion-net-inflows",
+      "published": "2026-12-18 14:53",
+      "raw_summary": "Hong Kong saw more locally domiciled funds and capital inflows in the third quarter, but combined assets under management (AUM) fell as rising bond yields and mixed equity market performance weighed o",
+      "insight": {
+        "what": "香港证监会数据显示，尽管第三季度净流入47亿美元，香港基金总资产仍缩水2.3%。",
+        "why": "市场原以为资金流入就会推高规模，但这次说明债券收益率上升会压低资产估值，存量基金持有人和资管机构收益要重估。",
+        "chain": "债券收益率上升 → 债券价格下跌 → 基金持仓市值缩水 → 新流入被估值下跌抵消 → 总资产反而下降2.3% → 资管机构管理费收入承压 → 香港资管业务估值受压",
+        "notes": [
+          "资产规模由份额数量和每份净值共同决定：净流入让份额增加，但利率上升会让持仓跌价，净值下降，两者一增一减。",
+          "收益率上升债券价格下跌：债券价格和收益率呈反向变动，新债利息更高时，旧债必须降价才有人买。",
+          "净流入只是资金申购减去赎回，代表新钱进来；它不等于资产增值，因为原有投资的市值可能同时下跌。",
+          "资管机构靠管理费赚钱，费率通常是资产规模的一定比例，规模缩水会直接压缩它的收入。",
+          "为什么股票表现混合也拖累？基金里除债券还有股票仓位，股市涨跌也会影响净值，估值判断要看组合整体。"
+        ]
+      }
+    }
+  ],
+  "tech": [
+    {
+      "title": "Singapore Banks Suffer $44 Billion Rout as AI Lending Fears Grow",
+      "source": "Bloomberg Technology",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/singapore-banks-suffer-44-billion-rout-as-ai-lending-fears-grow",
+      "published": "2026-12-18 13:22",
+      "raw_summary": "Singapore’s top banks have shed $44 billion in market value since the US tightened chip export restrictions in mid-November, fueling concerns over their loan exposure to Southeast Asian data center de",
+      "insight": {
+        "what": "新加坡主要银行自美国11月中旬收紧芯片出口限制以来市值蒸发440亿美元，市场担忧其数据中心贷款敞口。",
+        "why": "此前市场把东南亚数据中心建设视为银行优质贷款增长点，出口收紧让项目延误和坏账风险上升，银行股估值要重估。",
+        "chain": "美国收紧芯片出口 → 东南亚数据中心建设放缓 → 项目融资还款前景恶化 → 新加坡银行贷款敞口受损 → 市场担心坏账上升 → 银行股遭抛售 → 新加坡银行板块市值蒸发",
+        "notes": [
+          "贷款敞口指银行借给某个行业或项目的钱，占银行总资产的比例越大，行业一出问题银行受到的冲击就越重。",
+          "为什么芯片出口限制会波及数据中心？数据中心按计划装服务器，芯片拿不到，项目进度和收入都会受影响，还贷能力随之下降。",
+          "为什么银行怕坏账？贷款收不回时要计提减值、冲减利润，市场担心坏账增加就会先压低银行股价。",
+          "市值蒸发440亿美元指股价下跌导致总市值缩水，不等于银行真的亏了这么多钱，而是投资者预期变差。",
+          "AI 贷款押注：银行把给数据中心和 AI 项目的长期贷款当作新增长点，若行业扩张放缓，这部分贷款质量最先承压。"
+        ]
+      }
+    },
+    {
+      "title": "Micron’s Outlook Falls Short of Expectations",
+      "source": "Bloomberg Technology",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-18/micron-s-outlook-falls-short-of-expectations-video",
+      "published": "2026-12-18 14:48",
+      "raw_summary": "Micron slipped in postmarket trading after the largest US memory-chip maker delivered an underwhelming sales forecast. Bloomberg's Neil Campling has the details. (Source: Bloomberg)",
+      "insight": {
+        "what": "美国最大存储芯片制造商美光发布不及预期的销售预测，股价盘后下跌。",
+        "why": "市场原本押注 AI 服务器拉动存储芯片需求、推动美光业绩上行，这份保守指引让投资者重新评估存储芯片周期和 AI 算力开支节奏。",
+        "chain": "美光销售指引不及预期 → 市场怀疑AI算力需求 → 存储芯片涨价预期降温 → 美光盈利预测被下调 → 美光股价盘后下跌 → 存储与芯片板块跟随承压 → AI硬件估值重新定价",
+        "notes": [
+          "存储芯片是 AI 服务器的必需部件，高带宽内存等产品在训练大模型时用量很大，美光是全球主要供应商之一。",
+          "销售指引是公司对未来一个季度收入的预测，指引不及预期往往被看作需求和价格走弱的信号，股价会先反应。",
+          "存储芯片是强周期行业，价格涨跌幅度大：需求旺时量价齐升，需求放缓时库存高企、价格快速回落。",
+          "为什么美光能代表 AI 算力节奏？数据中心扩建若放慢，存储订单和价格会先反映，其指引常被视为风向标。",
+          "股价盘后下跌：美股的盘后交易反映财报发布后的即时反应，流动性较低，但能显示投资者对新信息的判断。"
+        ]
+      }
+    }
+  ],
+  "source_stats": {
+    "fed": {
+      "count": 8,
+      "tier": "stable"
+    },
+    "ecb": {
+      "count": 7,
+      "tier": "stable"
+    },
+    "treasury_fr": {
+      "count": 5,
+      "tier": "optional"
+    },
+    "wsj_markets": {
+      "count": 0,
+      "tier": "optional"
+    },
+    "cnbc_econ": {
+      "count": 13,
+      "tier": "stable"
+    },
+    "cnbc_fin": {
+      "count": 20,
+      "tier": "stable"
+    },
+    "economist_fin": {
+      "count": 11,
+      "tier": "stable"
+    },
+    "wallstreetcn": {
+      "count": 0,
+      "tier": "stable"
+    },
+    "eastmoney": {
+      "count": 19,
+      "tier": "optional"
+    },
+    "ft_markets": {
+      "count": 20,
+      "tier": "optional"
+    },
+    "csrc_news": {
+      "count": 4,
+      "tier": "optional"
+    },
+    "safe": {
+      "count": 1,
+      "tier": "optional"
+    },
+    "federal_register": {
+      "count": 5,
+      "tier": "stable"
+    },
+    "whitehouse": {
+      "count": 10,
+      "tier": "stable"
+    },
+    "ustr": {
+      "count": 9,
+      "tier": "stable"
+    },
+    "bbc_world": {
+      "count": 20,
+      "tier": "stable"
+    },
+    "dw_world": {
+      "count": 12,
+      "tier": "stable"
+    },
+    "defensenews": {
+      "count": 10,
+      "tier": "stable"
+    },
+    "un_news": {
+      "count": 20,
+      "tier": "optional"
+    },
+    "npr_world": {
+      "count": 10,
+      "tier": "optional"
+    },
+    "scmp_china": {
+      "count": 20,
+      "tier": "optional"
+    },
+    "ars_technica": {
+      "count": 20,
+      "tier": "stable"
+    },
+    "the_verge": {
+      "count": 10,
+      "tier": "stable"
+    },
+    "bloomberg_tech": {
+      "count": 20,
+      "tier": "stable"
+    },
+    "qbitai": {
+      "count": 10,
+      "tier": "optional"
+    }
+  }
+}
