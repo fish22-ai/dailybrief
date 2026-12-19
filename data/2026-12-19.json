@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-19",
+  "mode": "llm",
+  "markets": [
+    {
+      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "source": "CNBC Finance",
+      "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+      "published": "2026-12-19 03:54",
+      "raw_summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
+      "insight": {
+        "what": "纽约联储主席威廉姆斯称，人工智能带来的需求正在推高物价，可能需要更高利率。",
+        "why": "市场原本押注加息接近尾声，这番话提高了利率更高更久的预期，短端美债和美元压力上升。",
+        "chain": "人工智能投资旺盛 → 经济需求增加 → 物价上涨压力 → 美联储更鹰 → 降息预期下降 → 短端美债收益率上升 → 美元走强",
+        "notes": [
+          "纽约联储主席是美联储核心决策者之一，他公开谈通胀和利率，往往预示政策方向，市场会认真对待。",
+          "鹰派 hawkish 和鸽派 dovish：鹰派优先压通胀，通胀高就倾向加息收紧货币；鸽派优先保就业，对通胀更宽容。",
+          "短端美债收益率对政策利率最敏感，反映市场对未来一两年利率路径的预期，所以加息预期一变它先动。",
+          "收益率上升债券价格下跌：债券价格和收益率呈反向变动，新债利息更高时旧债要降价才有人买。",
+          "美元走强原因：利率更高让美元资产回报更高，全球资金买入美元，推高美元汇率，也加重新兴市场偿债压力。"
+        ]
+      }
+    }
+  ],
+  "policy": [
+    {
+      "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
+      "source": "DW",
+      "url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-world-4025-rdf",
+      "published": "2026-12-19 01:33",
+      "raw_summary": "German Foreign Minister Johann Wadephul held an eight-nation summit to discuss disruptions to freedom of navigation in the Black Sea, the Strait of Hormuz and the Bab el-Mandeb.",
+      "insight": {
+        "what": "德国召集八国开会，呼吁保障黑海、霍尔木兹海峡和曼德海峡的航行安全。",
+        "why": "这些海峡是全球石油和货物运输要道，航道受阻会推高油价和运费，加重通胀，让央行更难降息。",
+        "chain": "海峡航行受阻 → 油轮运输成本上升 → 石油价格上涨 → 全球通胀压力加大 → 央行降息更难 → 债券收益率上升",
+        "notes": [
+          "霍尔木兹海峡和曼德海峡是全球海运咽喉，大量石油和集装箱货物经过这里，一旦不安全，运输成本立刻上升。",
+          "运费和油价上涨会传导到通胀：企业运输成本变高，最终部分转嫁给消费者，物价随之上升。",
+          "油价上涨为何让央行更难降息？能源涨价推高整体物价，央行要压通胀，就不敢轻易宽松货币。",
+          "债券收益率是持有债券到期的年化回报，通胀预期上升时，投资者要求更高回报，收益率随之上行。",
+          "为什么关注能源通胀？它属于外部冲击，央行加息也难立刻增加石油供给，所以政策往往投鼠忌器。"
+        ]
+      }
+    },
+    {
+      "title": "Trump ties future of US troops in South Korea to trade deficit",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit",
+      "published": "2026-12-19 13:18",
+      "raw_summary": "US President Donald Trump pressed South Korean President Lee Jae Myung on Friday over the countries’ trade imbalance and the cost of stationing US troops in South Korea, ‌with Seoul saying the two lea",
+      "insight": {
+        "what": "特朗普把驻韩美军去留与美韩贸易逆差挂钩，要求韩国在贸易和驻军费用上让步。",
+        "why": "市场原本预期美韩同盟稳定，这番施压增加了贸易摩擦和韩国资产的不确定性，韩元与韩股承压。",
+        "chain": "美国施压韩国贸易 → 贸易摩擦风险上升 → 韩国出口预期转弱 → 韩元面临贬值压力 → 外资流出韩国资产 → 韩股承压",
+        "notes": [
+          "贸易逆差是指一国进口大于出口，特朗普长期把它视为不公平，常用关税或驻军费用作为谈判筹码。",
+          "为什么贸易摩擦会压低韩元？出口预期变差，投资者减少持有韩元资产，需求下降让韩元贬值。",
+          "汇率是两种货币之间的比价，韩元贬值意味着同样一美元能换更多韩元，通常伴随资本外流。",
+          "外资流出韩国资产：全球基金担心风险和汇兑损失，会减持韩股韩债，资金回流美元，进一步压低韩元。",
+          "驻军费用被政治化，说明安全议题和经贸议题捆绑，盟友的不确定性上升，会影响区域资本流动。"
+        ]
+      }
+    }
+  ],
+  "tech": [
+    {
+      "title": "Amazon Plans to Back Vistra Nuclear Project in Pennsylvania",
+      "source": "Bloomberg Technology",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania",
+      "published": "2026-12-19 08:34",
+      "raw_summary": "Amazon.com Inc. plans to invest in a project to build a dozen small next-generation reactors at Vistra Corp.’s Pennsylvania nuclear plant, part of its efforts to power the artificial intelligence buil",
+      "insight": {
+        "what": "亚马逊计划投资Vistra在宾夕法尼亚的核电项目，建十二座小型反应堆为人工智能供电。",
+        "why": "人工智能数据中心耗电巨大，科技巨头锁定核电供应，改变了电力成本和算力扩张的预期，利好核电产业链。",
+        "chain": "人工智能算力扩张 → 数据中心耗电激增 → 电网供电成瓶颈 → 巨头投资核电 → 核电订单增加 → 电力设备商受益",
+        "notes": [
+          "小型模块化反应堆 small modular reactor 是体积更小、可分批建设的核电站，相比传统大机组，建设周期短、选址更灵活。",
+          "为什么科技公司要自建核电？人工智能数据中心用电量极大且要全天候稳定供电，风电光伏不稳定，核电更可靠。",
+          "算力扩张的瓶颈正从芯片转向电力：没有足够稳定的电，建好的芯片也跑不起来，电力成本决定扩张速度。",
+          "资本开支 capital expenditure 是企业花钱建厂、买设备的长期投入，亚马逊投核电会推高现金流压力但锁定长期电价。",
+          "对核电产业链的影响：订单增加会带动反应堆设备、铀燃料和工程建设公司，相关资产估值可能重估。"
+        ]
+      }
+    },
+    {
+      "title": "Widening Cracks Threaten AI-Driven Fundraising Boom in Taiwan",
+      "source": "Bloomberg Technology",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/widening-cracks-threaten-ai-driven-fundraising-boom-in-taiwan",
+      "published": "2026-12-19 10:00",
+      "raw_summary": "After racking up a record amount of fundraising this year, Taiwanese companies face a more challenging outlook as concerns increasingly swirl around the buildout in artificial intelligence and retreat",
+      "insight": {
+        "what": "彭博报道台湾企业今年人工智能相关募资创纪录，但市场回落使后续融资前景转差。",
+        "why": "市场原本预期人工智能融资热潮延续，报道提示融资窗口可能收窄，牵动台湾科技股和全球算力资本开支。",
+        "chain": "人工智能融资降温 → 台企募资难度上升 → 资本开支计划放缓 → 算力订单预期转弱 → 台湾科技股承压 → 全球芯片链受影响",
+        "notes": [
+          "募资就是公司通过发行股票或债券向市场借钱，募资顺利说明投资者看好，募资变难反映风险偏好下降。",
+          "资本开支是企业花钱建厂、买设备的长期投资，人工智能资本开支放缓，意味着对芯片和服务器的需求会减弱。",
+          "为什么台湾是关键？台湾聚集了全球主要的芯片制造和电子代工企业，人工智能硬件订单很大部分在这里落地。",
+          "风险偏好下降：投资者对高估值、高投入的人工智能项目变得谨慎，要求更高回报，融资成本随之上行。",
+          "产业链传导：台湾订单转弱会向上游设备、材料供应商蔓延，也会影响全球半导体的景气预期。"
+        ]
+      }
+    }
+  ],
+  "source_stats": {
+    "fed": {
+      "count": 7,
+      "tier": "stable"
+    },
+    "ecb": {
+      "count": 9,
+      "tier": "stable"
+    },
+    "treasury_fr": {
+      "count": 5,
+      "tier": "optional"
+    },
+    "wsj_markets": {
+      "count": 0,
+      "tier": "optional"
+    },
+    "cnbc_econ": {
+      "count": 12,
+      "tier": "stable"
+    },
+    "cnbc_fin": {
+      "count": 20,
+      "tier": "stable"
+    },
+    "economist_fin": {
+      "count": 11,
+      "tier": "stable"
+    },
+    "wallstreetcn": {
+      "count": 0,
+      "tier": "stable"
+    },
+    "eastmoney": {
+      "count": 17,
+      "tier": "optional"
+    },
+    "ft_markets": {
+      "count": 20,
+      "tier": "optional"
+    },
+    "csrc_news": {
+      "count": 6,
+      "tier": "optional"
+    },
+    "safe": {
+      "count": 1,
+      "tier": "optional"
+    },
+    "federal_register": {
+      "count": 5,
+      "tier": "stable"
+    },
+    "whitehouse": {
+      "count": 8,
+      "tier": "stable"
+    },
+    "ustr": {
+      "count": 9,
+      "tier": "stable"
+    },
+    "bbc_world": {
+      "count": 20,
+      "tier": "stable"
+    },
+    "dw_world": {
+      "count": 11,
+      "tier": "stable"
+    },
+    "defensenews": {
+      "count": 10,
+      "tier": "stable"
+    },
+    "un_news": {
+      "count": 20,
+      "tier": "optional"
+    },
+    "npr_world": {
+      "count": 10,
+      "tier": "optional"
+    },
+    "scmp_china": {
+      "count": 20,
+      "tier": "optional"
+    },
+    "ars_technica": {
+      "count": 20,
+      "tier": "stable"
+    },
+    "the_verge": {
+      "count": 10,
+      "tier": "stable"
+    },
+    "bloomberg_tech": {
+      "count": 20,
+      "tier": "stable"
+    },
+    "qbitai": {
+      "count": 10,
+      "tier": "optional"
+    }
+  }
+}
