@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-30",
+  "mode": "llm",
+  "markets": [
+    {
+      "title": "Tanker profits soar as freight rates hit records amid conflicts and droughts",
+      "source": "FT Markets",
+      "url": "https://www.ft.com/content/72d3fbd6-3511-476d-9477-6d137de86b6b?syn-25a6b1a6=1",
+      "published": "2026-12-29 13:00",
+      "raw_summary": "Industry players seeing historic levels of wealth generation as attacks on vessels and bad weather hit critical shipping routes",
+      "insight": {
+        "what": "船只遇袭与干旱冲击关键航线，油轮运费创历史新高，航运公司利润大幅飙升。",
+        "why": "市场原本认为运输成本会随需求平稳回落，如今运价创纪录推高原油到岸成本与通胀风险，利率维持高位的预期升温，能源与航运资产需要重新估值。",
+        "chain": "航线和运河受阻 → 船舶绕行航程变长 → 可用运力被航程占用 → 油轮运费升至纪录 → 原油到岸成本上升 → 通胀预期随之抬升 → 央行降息预期推后 → 债券收益率上行",
+        "notes": [
+          "运费运价：把一船货物从一个港口运到另一个港口的租船价格。航线变长、能用的船变少时，货主争抢船只，运价就会快速抬升。",
+          "为什么干旱也会推高运费？运河水位太低时船只能减载或排队，通过量下降，相当于凭空少了一批运力，船只被迫绕远路。",
+          "到岸成本：商品本身价格加上运费和保险费。原油运费上涨会直接抬高进口国拿到的油价，哪怕产油国出厂价并没有变。",
+          "通胀预期 inflation expectation：投资者和企业对未来物价涨幅的判断。运输费涨价会沿供应链传导到成品油和各类商品，让人担心物价更持久地偏高。",
+          "收益率上升债券价格下跌：债券价格和收益率呈反向变动，因为新债利息更高时，旧债必须降价才有人愿意买。",
+          "油轮公司利润为什么大涨？运费是它们的主要收入，而船员工资、船舶折旧等成本短期内变化不大，收入多出来的部分大多变成利润。"
+        ]
+      }
+    },
+    {
+      "title": "Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026",
+      "source": "FT Markets",
+      "url": "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1",
+      "published": "2026-12-29 09:00",
+      "raw_summary": "CSI 300 index on track for its biggest annual slide since the pandemic",
+      "insight": {
+        "what": "2026 年中国科技股遭遇剧烈抛售，沪深300指数全年跌幅料创疫情以来最大。",
+        "why": "市场原本期待中国科技资产延续估值修复，集中抛售改变了风险偏好回升的预期，大盘指数与人民币资产的吸引力都要重新定价。",
+        "chain": "科技股被集中抛售 → 高估值板块估值回落 → 沪深300指数大幅下挫 → 风险偏好随之降温 → 资金转向债券等避险资产 → 股票风险溢价上升 → 外资减少买入人民币资产 → 人民币汇率承压",
+        "notes": [
+          "沪深300指数：由上海和深圳交易所市值最大、交易最活跃的300家公司组成，常被用来衡量中国大盘股的整体表现。",
+          "估值回落：股价反映市场愿意为未来盈利付出的价格。高估值股票在买入意愿下降时，价格下调幅度通常更大。",
+          "风险偏好 risk appetite：投资者愿意承担多大波动去换收益。偏好高时敢买股票，偏好低时更愿意持有债券或现金。",
+          "股票风险溢价 equity risk premium：买股票相对买无风险国债多要求的额外回报。股市波动加大时，投资者要求的补偿会更高。",
+          "为什么全年大跌会影响资本流动？全球资金按收益和风险配置资产，一个市场持续走弱会促使部分外资减仓，并转向其他市场。",
+          "汇率为什么可能承压？外资买入中国股票需要换成人民币，卖出股票后要换回外币，集中撤出会增加人民币的卖压。"
+        ]
+      }
+    }
+  ],
+  "policy": [
+    {
+      "title": "Hong Kong records highest number of mandatory delistings in 3 years amid tighter rules",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/business/markets/article/3378825/hong-kong-records-highest-number-mandatory-delistings-3-years-amid-tighter-rules",
+      "published": "2026-12-30 14:00",
+      "raw_summary": "Hong Kong is on course for its highest level of delistings in three years, as regulators tighten enforcement and raise the bar for companies seeking to resume trading, with the wave of delisting and l",
+      "insight": {
+        "what": "香港监管收紧执法并提高复牌门槛，今年强制退市公司数料创三年新高，长期停牌股承压。",
+        "why": "市场原本寄望停牌公司大多能整改复牌，新门槛改变了这一预期，小盘股与壳股价值被重新评估，资金更偏向合规龙头。",
+        "chain": "复牌门槛被提高 → 长期停牌公司难达标 → 强制退市数量增加 → 壳公司稀缺价值下降 → 小盘股风险重估 → 资金转向合规大盘股 → 港股内部估值分化 → 新股市场信誉受益",
+        "notes": [
+          "强制退市 delisting：公司不再符合交易所持续上市要求，被监管决定摘牌，股票之后不能再在主板交易。",
+          "停牌与复牌：停牌是股票暂时停止交易，常见于公司迟迟交不出财报或涉嫌违规；复牌是整改后恢复交易，需要监管认可。",
+          "为什么要提高复牌门槛？如果长期停牌也能轻松恢复上市，投资者会继续押注问题公司，提高门槛能把不符合条件的公司清出市场。",
+          "壳资源：指本身业务微弱、但保有上市资格的公司，过去有人愿意出钱买下它来借壳上市。退市变多会压低这类壳的价码。",
+          "为什么资金会转向大盘股？监管趋严时，财务透明、成交活跃的大公司风险更低，避险资金更愿意集中在这类标的。",
+          "退市和新股发行的关系：退市通道通畅、上市标准清晰，能提升市场对港股整体质量的信心，有助于新股吸引长期资金。"
+        ]
+      }
+    },
+    {
+      "title": "Trump’s Cuba strike tests tariff-wary Southeast Asia after Venezuela and Iran",
+      "source": "SCMP",
+      "url": "https://www.scmp.com/week-asia/politics/article/3379788/trumps-cuba-strike-tests-tariff-wary-southeast-asia-after-venezuela-and-iran",
+      "published": "2026-12-30 14:51",
+      "raw_summary": "Condemnation and protests over the US strikes on Cuba are rippling across Southeast Asia, with a rally planned outside the US embassy in Bangkok on Wednesday evening and foreign ministries from Malays",
+      "insight": {
+        "what": "美国对古巴发动空袭后，马来西亚至越南等东南亚国家公开谴责，曼谷还计划举行抗议。",
+        "why": "东南亚各国正担心美国关税，公开表态让贸易谈判的政治空间变窄，市场开始重新评估区域出口与外资流入的不确定性。",
+        "chain": "美国空袭古巴 → 东南亚多国公开谴责 → 民众反美情绪升温 → 政府关税谈判空间收窄 → 区域贸易政策不确定性上升 → 外资暂缓追加当地投资 → 东南亚股市与货币承压",
+        "notes": [
+          "关税谈判：两国就互相征收的进口税税率进行磋商。一国若在政治上承压，政府在做出让步时往往更受约束。",
+          "为什么地缘冲突会传到贸易？美国把军事行动与贸易政策都当作谈判筹码，贸易伙伴的公开不满可能让经贸议题更难谈拢。",
+          "风险溢价 risk premium：投资者持有某国资产时，为政治和政策不确定性额外要求的回报补偿。不确定性升高时，要求的补偿更高。",
+          "资本流动：资金跨国寻找回报与安全的去向。区域政治摩擦加剧时，部分外资会先放慢投资节奏，等待局势明朗。",
+          "汇率与股市为什么敏感？外资买卖当地股票和债券都要换汇，投资放慢会减少本币买盘，同时压低股市愿意给出的估值。"
+        ]
+      }
+    }
+  ],
+  "tech": [
+    {
+      "title": "Huawei Touts Sales Record and Massive AI Chip Demand",
+      "source": "Bloomberg Technology",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/huawei-touts-sales-record-and-massive-ai-chip-demand",
+      "published": "2026-12-30 12:03",
+      "raw_summary": "Huawei Technologies Co. reached a new high with 1 trillion yuan ($150 billion) in sales in 2026 and committed to investing to overcome supply bottlenecks in the AI era.",
+      "insight": {
+        "what": "华为称 2026 年销售额达一万亿元创新高，人工智能芯片需求旺盛，并将投资突破供应瓶颈。",
+        "why": "市场原本担心算力供应受限会拖累国产人工智能扩张，这一表态提高了产业链扩产与替代提速的预期，芯片设备与制造环节受益。",
+        "chain": "人工智能芯片需求强劲 → 华为加码投资扩产 → 供应链瓶颈逐步缓解 → 国产算力交付量提升 → 晶圆制造与设备订单增加 → 上游资本开支上行 → 国产芯片份额预期抬升 → 相关供应商盈利重估",
+        "notes": [
+          "供应瓶颈：生产链条中产能最小、最难扩大的那一环。芯片设计出来后，还要靠制造、封装和设备配合，任一环节卡住都会限制出货。",
+          "资本开支 capital expenditure：企业为建厂、买设备和扩大产能花出去的钱。加码投资通常会把订单带到上游设备和材料公司。",
+          "晶圆代工与封装：晶圆代工是按设计把芯片造出来，先进封装则把多颗芯片组装得更紧凑、互联更快，两者都是算力芯片的关键环节。",
+          "为什么国产算力份额会被重估？当本土芯片能稳定大批量供货，下游企业采购时就不必过度依赖进口，产业链的长期收入预期随之改变。",
+          "盈利重估：股价反映的是市场对未来利润的判断。订单和产能预期变好时，分析师会调高盈利预测，估值也随之调整。"
+        ]
+      }
+    },
+    {
+      "title": "S&P 500 Sends ‘Death Cross’ Signal on AI Selloff",
+      "source": "Bloomberg Technology",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-29/s-p-500-sends-death-cross-signal-on-ai-selloff-video",
+      "published": "2026-12-30 05:20",
+      "raw_summary": "Stocks dropped on concern about a more aggressive US approach to reining in artificial intelligence model developers amid cybersecurity risks. Bond yields rose. In a thin trading session, the S&amp;P ",
+      "insight": {
+        "what": "市场担忧美国从严监管人工智能模型开发商，科技股领跌，标普500出现死亡交叉信号，债券收益率上行。",
+        "why": "市场原本定价人工智能监管温和、巨头资本开支能顺利变现，监管趋严的担忧改变了这一预期，科技股估值与指数走势都要重估。",
+        "chain": "美方拟从严监管模型商 → 人工智能商业化预期下修 → 算力与云支出回报存疑 → 大型科技股率先下跌 → 标普500指数走低 → 短期均线跌破长期均线 → 趋势资金被动减仓 → 股指承压并放大波动",
+        "notes": [
+          "死亡交叉 death cross：短期移动平均线跌破长期移动平均线，被技术分析视为趋势转弱信号，本身不预测涨跌，但会触发部分程序化减仓。",
+          "移动平均线：把过去一段日子里的收盘价取平均连成线，用来滤掉单日波动、看趋势方向。短期线反应快，长期线更平滑。",
+          "为什么监管会压低科技股估值？更严的安全要求会抬高合规成本、延缓产品上线，市场因此下调未来利润预期，愿意给出的估值倍数也随之下降。",
+          "资本开支回报：巨头买芯片、建数据中心属于前期投入，需要靠后续服务收入慢慢收回。若监管或需求拖慢变现，投入回报率就会被重新审视。",
+          "债券收益率上行为什么值得留意？股市下跌时资金未必都去买国债，若市场同时担心监管和利率路径，债券收益率也可能一起上行。",
+          "清淡交易时段：参与买卖的人少，同样规模的卖单也容易把价格推得更远，技术信号和单日跌幅可能被放大。"
+        ]
+      }
+    }
+  ],
+  "source_stats": {
+    "fed": {
+      "count": 5,
+      "tier": "stable"
+    },
+    "ecb": {
+      "count": 8,
+      "tier": "stable"
+    },
+    "treasury_fr": {
+      "count": 0,
+      "tier": "optional"
+    },
+    "wsj_markets": {
+      "count": 0,
+      "tier": "optional"
+    },
+    "cnbc_econ": {
+      "count": 2,
+      "tier": "stable"
+    },
+    "cnbc_fin": {
+      "count": 19,
+      "tier": "stable"
+    },
+    "economist_fin": {
+      "count": 6,
+      "tier": "stable"
+    },
+    "wallstreetcn": {
+      "count": 0,
+      "tier": "stable"
+    },
+    "eastmoney": {
+      "count": 19,
+      "tier": "optional"
+    },
+    "ft_markets": {
+      "count": 20,
+      "tier": "optional"
+    },
+    "csrc_news": {
+      "count": 5,
+      "tier": "optional"
+    },
+    "safe": {
+      "count": 1,
+      "tier": "optional"
+    },
+    "federal_register": {
+      "count": 0,
+      "tier": "stable"
+    },
+    "whitehouse": {
+      "count": 4,
+      "tier": "stable"
+    },
+    "ustr": {
+      "count": 6,
+      "tier": "stable"
+    },
+    "bbc_world": {
+      "count": 20,
+      "tier": "stable"
+    },
+    "dw_world": {
+      "count": 12,
+      "tier": "stable"
+    },
+    "defensenews": {
+      "count": 10,
+      "tier": "stable"
+    },
+    "un_news": {
+      "count": 19,
+      "tier": "optional"
+    },
+    "npr_world": {
+      "count": 10,
+      "tier": "optional"
+    },
+    "scmp_china": {
+      "count": 20,
+      "tier": "optional"
+    },
+    "ars_technica": {
+      "count": 20,
+      "tier": "stable"
+    },
+    "the_verge": {
+      "count": 10,
+      "tier": "stable"
+    },
+    "bloomberg_tech": {
+      "count": 19,
+      "tier": "stable"
+    },
+    "qbitai": {
+      "count": 10,
+      "tier": "optional"
+    }
+  }
+}
