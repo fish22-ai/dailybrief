@@ -1,0 +1,192 @@
+{
+  "date": "2027-01-01",
+  "mode": "llm",
+  "markets": [
+    {
+      "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+      "source": "FT Markets",
+      "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+      "published": "2027-01-01 02:08",
+      "raw_summary": "Wall Street stocks slide as traders fret over spectre of fresh flare-up of hostilities in the Middle East",
+      "insight": {
+        "what": "特朗普权衡对伊朗发动新一轮打击，油价与美债收益率跳升，华尔街股市下滑。",
+        "why": "市场原本押注中东局势阶段性降温，冲突再起的风险改变了通胀与利率路径预期，原油、国债和股票都要重新定价。",
+        "chain": "美方考虑打击伊朗 → 中东冲突风险上升 → 原油供应中断担忧 → 国际油价跳升 → 通胀预期随之抬高 → 美债收益率上行 → 股票折现率上升 → 华尔街股市下滑",
+        "notes": [
+          "通胀预期 inflation expectation：投资者和企业对未来物价涨幅的判断。油价上涨会沿运输和化工链条扩散，让人担心物价更持久地偏高。",
+          "为什么油价一有冲突就跳？原油贸易高度依赖霍尔木兹海峡等通道，市场担心供应受阻时，会提前抢买现货与期货，价格立刻反映风险。",
+          "收益率上升债券价格下跌：债券价格和收益率呈反向变动，因为新债利息更高时，旧债必须降价才有人愿意买。",
+          "为什么油价会推高美债收益率？能源涨价抬升通胀预期，投资者要求更高的补偿才肯长期持有国债，收益率随之上行。",
+          "折现率 discount rate：把未来能拿到的钱换算成今天价值时使用的利率。折现率上升，未来盈利折算到今天就更不值钱。",
+          "风险溢价 risk premium：持有资产时为战争和政策不确定性额外要求的回报补偿。不确定性升高时，股市愿意给出的估值会下降。"
+        ]
+      }
+    },
+    {
+      "title": "Copper surges after Trump imposes new tariff",
+      "source": "FT Markets",
+      "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
+      "published": "2026-12-31 17:49",
+      "raw_summary": "15% levy on refined metal to take effect in January",
+      "insight": {
+        "what": "特朗普宣布对精炼铜加征 15% 关税，将于一月生效，铜价随即大涨。",
+        "why": "市场原本按全球可自由流通的铜定价，关税改变了美国进口成本与区域价差预期，铜价、工业金属和相关制造业成本都要重估。",
+        "chain": "美国对精炼铜加征关税 → 进口铜到岸成本上升 → 美国铜价相对海外走高 → 贸易商提前抢运套利 → 全球铜供应重新分配 → 精炼铜价格大涨 → 电力设备与制造业成本上升",
+        "notes": [
+          "精炼铜：经过冶炼提纯、可直接用于电线电缆和电机的铜。它是电网建设、数据中心供电和电动车制造的基础金属。",
+          "关税 tariff：一国对进口商品额外征收的税。税款通常由进口商先垫付，再反映在售价里，所以会直接抬高进口成本。",
+          "到岸成本：商品出厂价加上运费、保险费和进口税。关税上调时，即便海外出厂价没变，进口商拿货的总成本也会上升。",
+          "区域价差：同一商品在不同市场的价格差。关税把美国市场和其他市场隔开，两地价差扩大后，贸易商会把铜运往价更高的地方。",
+          "为什么铜价对全球预期敏感？铜的需求集中在电网、建筑和工业设备，供给又受矿山和冶炼产能约束，一旦流通格局改变，价格容易快速波动。",
+          "成本传导：铜价上涨会抬高电缆、变压器和电机造价，下游电力与制造企业要么压缩利润，要么把成本转嫁给客户。"
+        ]
+      }
+    }
+  ],
+  "policy": [
+    {
+      "title": "Addressing Threats to the United States Posed by the Situation in Somalia",
+      "source": "White House",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/",
+      "published": "2026-12-31 10:36",
+      "raw_summary": "By the authority vested in me as President by the Constitution and the laws of the United States of America, including the International Emergency Economic Powers Act (50&#160;U.S.C. 1701 et seq.) (IE",
+      "insight": {
+        "what": "美国总统签署行政令，援引紧急经济权力法，就索马里局势宣布应对威胁的措施。",
+        "why": "市场原本把当地风险视为局部安全议题，动用紧急经济权力提高了制裁与资金往来受限的预期，区域贸易与资本流动需要重新评估。",
+        "chain": "总统动用紧急经济权力 → 宣布国家紧急状态 → 制裁与交易限制工具就绪 → 相关资金往来风险上升 → 区域贸易与航运避险增加 → 风险溢价随之抬升 → 局部资本流入趋于谨慎",
+        "notes": [
+          "国际紧急经济权力法 IEEPA：美国法律赋予总统在国家安全受威胁时管制对外经济往来的权限，常用于制裁和冻结资产。",
+          "国家紧急状态：由总统正式宣布的非常状态，会启动平时不用的特别法律工具，让行政部门更快采取限制措施。",
+          "制裁 sanctions：限制与特定国家、机构或个人做生意、汇款或提供金融服务，目的是施压，也会抬高合规与结算成本。",
+          "为什么行政令比立法反应更快？总统可以直接签署生效，不必经过国会辩论，市场往往在文本细节公布前就开始重估风险。",
+          "风险溢价 risk premium：投资者持有某国或某区域资产时，为政治与政策不确定性额外要求的回报补偿，不确定性越高补偿越高。",
+          "资本流动如何受影响？跨境资金会先降低对高风险地区的敞口，转向更透明的市场，当地货币与债券因此承受卖压。"
+        ]
+      }
+    }
+  ],
+  "tech": [
+    {
+      "title": "2026’s biggest power play",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "published": "2026-12-31 20:00",
+      "raw_summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intend",
+      "insight": {
+        "what": "Meta 路易斯安那人工智能数据中心用电料达新奥尔良市三倍，当地电力公司计划新建三座燃气电站。",
+        "why": "市场原本低估人工智能算力扩张对电网的压力，供电从闲置容量转向新建电源，改变了数据中心成本曲线与电力资本开支预期。",
+        "chain": "人工智能数据中心密集建设 → 单体用电规模大幅抬升 → 现有电网裕度被迅速占用 → 公用事业公司新建燃气电站 → 电力与燃气资本开支上升 → 数据中心供电成本抬升 → 算力扩张速度受电网约束 → 电力与设备链投资重估",
+        "notes": [
+          "电网裕度：发电和输电能力减去当前用电量后剩下的余量。数据中心一次性接入巨大负荷，会把原本宽裕的裕度迅速吃掉。",
+          "为什么人工智能数据中心这么耗电？大量芯片需要持续运算，还要配套冷却系统，全年不停机，用电规模接近一座中等城市。",
+          "资本开支 capital expenditure：企业为建电厂、铺电网和买设备花出去的钱。新建电源会把订单带给燃气轮机、变压器和工程公司。",
+          "供电成本：数据中心除了买芯片，还要长期支付电费和并网费用。电价与建电成本上升，会直接抬高每次模型训练和推理的成本。",
+          "为什么电网会成为算力瓶颈？芯片可以较快采购交付，但电站和输电线路审批建设要数年，电力到位速度往往慢于机房建设。",
+          "燃气电站：用天然气发电的机组，建设相对快、能稳定供电，但会带来燃料成本波动和排放争议，因此选址常受关注。"
+        ]
+      }
+    }
+  ],
+  "source_stats": {
+    "fed": {
+      "count": 3,
+      "tier": "stable"
+    },
+    "ecb": {
+      "count": 4,
+      "tier": "stable"
+    },
+    "treasury_fr": {
+      "count": 0,
+      "tier": "optional"
+    },
+    "wsj_markets": {
+      "count": 0,
+      "tier": "optional"
+    },
+    "cnbc_econ": {
+      "count": 3,
+      "tier": "stable"
+    },
+    "cnbc_fin": {
+      "count": 17,
+      "tier": "stable"
+    },
+    "economist_fin": {
+      "count": 8,
+      "tier": "stable"
+    },
+    "wallstreetcn": {
+      "count": 0,
+      "tier": "stable"
+    },
+    "eastmoney": {
+      "count": 18,
+      "tier": "optional"
+    },
+    "ft_markets": {
+      "count": 20,
+      "tier": "optional"
+    },
+    "csrc_news": {
+      "count": 6,
+      "tier": "optional"
+    },
+    "safe": {
+      "count": 1,
+      "tier": "optional"
+    },
+    "federal_register": {
+      "count": 0,
+      "tier": "stable"
+    },
+    "whitehouse": {
+      "count": 8,
+      "tier": "stable"
+    },
+    "ustr": {
+      "count": 3,
+      "tier": "stable"
+    },
+    "bbc_world": {
+      "count": 20,
+      "tier": "stable"
+    },
+    "dw_world": {
+      "count": 12,
+      "tier": "stable"
+    },
+    "defensenews": {
+      "count": 10,
+      "tier": "stable"
+    },
+    "un_news": {
+      "count": 20,
+      "tier": "optional"
+    },
+    "npr_world": {
+      "count": 10,
+      "tier": "optional"
+    },
+    "scmp_china": {
+      "count": 20,
+      "tier": "optional"
+    },
+    "ars_technica": {
+      "count": 17,
+      "tier": "stable"
+    },
+    "the_verge": {
+      "count": 10,
+      "tier": "stable"
+    },
+    "bloomberg_tech": {
+      "count": 15,
+      "tier": "stable"
+    },
+    "qbitai": {
+      "count": 10,
+      "tier": "optional"
+    }
+  }
+}
